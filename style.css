@@ -1,0 +1,73 @@
+body{
+    background-image: linear-gradient(rgb(244, 236, 236),rgb(190, 174, 174));
+    height: 620px;
+    width: 980px;
+}
+
+.container{
+    width: 400px;
+    height: 600px;
+    background-color: white;
+    margin-left: 400px;
+    
+}
+.image{
+box-shadow: 0px 5px 5px rgb(215, 211, 211);
+
+}
+.image:hover{
+ cursor: pointer;
+ 
+
+}
+.text{
+    margin-top: -280px;
+    color: white;
+
+}
+.mainheading{
+    color: brown;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 250px;
+    margin-left:-100px;
+}
+hr{
+   
+    color: gray;
+    margin-left: 100px;
+   
+}
+.icons{
+    display: flex;
+    gap: 70px;
+    justify-content: center;
+}
+span{
+    color: brown;
+    font-weight: bold;
+    font-size: 30px;
+}
+h3{
+    color: gray;
+    margin-top: -5px;
+}
+button{
+    color: white;
+    background-color: brown;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border-radius: 10px;
+    width: 250px;
+    height: 30px;
+    font-weight: bold;
+    border: none;
+}
+button:hover{
+    color:brown;
+    background-color: white;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 20px;
+    border: 3px solid brown;
+   
+
+}
